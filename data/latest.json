@@ -1,11 +1,11 @@
 {
-  "fetched_at_utc": "2026-11-28T23:46:07+00:00",
-  "fetched_at_pkt": "2026-11-29T04:46:07+05:00",
+  "fetched_at_utc": "2026-11-29T03:57:08+00:00",
+  "fetched_at_pkt": "2026-11-29T08:57:08+05:00",
   "kse100": null,
-  "usd_pkr": 276.62,
+  "usd_pkr": 276.53,
   "gold": {
-    "pkr_per_tola_24k": 380542.0,
-    "pkr_per_gram_24k": 32626.0,
+    "pkr_per_tola_24k": 380418.0,
+    "pkr_per_gram_24k": 32615.0,
     "usd_per_oz": 3668.5,
     "change_pct": 0.47
   },
