@@ -1,18 +1,18 @@
 {
-  "fetched_at_utc": "2026-12-17T06:19:44+00:00",
-  "fetched_at_pkt": "2026-12-17T11:19:44+05:00",
+  "fetched_at_utc": "2026-12-17T13:27:27+00:00",
+  "fetched_at_pkt": "2026-12-17T18:27:27+05:00",
   "kse100": null,
   "usd_pkr": 276.29,
   "gold": {
-    "pkr_per_tola_24k": 383197.0,
-    "pkr_per_gram_24k": 32853.0,
-    "usd_per_oz": 3698.5,
-    "change_pct": 0.24
+    "pkr_per_tola_24k": 383528.0,
+    "pkr_per_gram_24k": 32882.0,
+    "usd_per_oz": 3701.7,
+    "change_pct": 0.33
   },
   "oil_brent": {
-    "price": 86.46,
-    "change": 1.68,
-    "change_pct": 1.98,
+    "price": 86.94,
+    "change": 2.16,
+    "change_pct": 2.55,
     "prev_close": 84.78
   },
   "manual": {
