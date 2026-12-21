@@ -1,19 +1,19 @@
 {
-  "fetched_at_utc": "2026-12-21T02:52:46+00:00",
-  "fetched_at_pkt": "2026-12-21T07:52:46+05:00",
+  "fetched_at_utc": "2026-12-21T09:47:51+00:00",
+  "fetched_at_pkt": "2026-12-21T14:47:51+05:00",
   "kse100": null,
   "usd_pkr": 276.7,
   "gold": {
-    "pkr_per_tola_24k": 380424.0,
-    "pkr_per_gram_24k": 32616.0,
-    "usd_per_oz": 3666.3,
-    "change_pct": -1.92
+    "pkr_per_tola_24k": 380196.0,
+    "pkr_per_gram_24k": 32596.0,
+    "usd_per_oz": 3664.1,
+    "change_pct": 0.7
   },
   "oil_brent": {
-    "price": 88.3,
-    "change": 5.13,
-    "change_pct": 6.17,
-    "prev_close": 83.17
+    "price": 87.64,
+    "change": 1.46,
+    "change_pct": 1.69,
+    "prev_close": 86.18
   },
   "manual": {
     "_instructions": "Edit this file in GitHub whenever PBS/OGRA/SBP publish new numbers. The fetcher script merges this into every snapshot automatically. No need to touch any other file.",
