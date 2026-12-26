@@ -1,6 +1,6 @@
 {
-  "fetched_at_utc": "2026-12-26T19:23:58+00:00",
-  "fetched_at_pkt": "2026-12-27T00:23:58+05:00",
+  "fetched_at_utc": "2026-12-26T22:53:05+00:00",
+  "fetched_at_pkt": "2026-12-27T03:53:05+05:00",
   "kse100": null,
   "usd_pkr": 276.45,
   "gold": {
@@ -10,9 +10,9 @@
     "change_pct": 0.3
   },
   "oil_brent": {
-    "price": 88.22,
-    "change": -2.39,
-    "change_pct": -2.64,
+    "price": 87.94,
+    "change": -2.67,
+    "change_pct": -2.95,
     "prev_close": 90.61
   },
   "manual": {
